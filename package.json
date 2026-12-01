@@ -50,7 +50,7 @@
   },
   "devDependencies": {
     "@exercism/eslint-config-tooling": "^0.10.0",
-    "@tsconfig/node16": "^16.1.8",
+    "@tsconfig/node16": "^16.1.10",
     "@types/jest": "^30.0.0",
     "@types/node": "^26.4.0",
     "@typescript-eslint/eslint-plugin": "^8.60.0",

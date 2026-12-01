@@ -64,8 +64,8 @@ importers:
         specifier: ^0.10.0
         version: 0.10.0(@exercism/babel-preset-typescript@0.7.0(supports-color@8.1.1))(@typescript-eslint/eslint-plugin@8.60.0(@typescript-eslint/parser@8.68.0(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.12.0(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3))(eslint@10.12.0(supports-color@8.1.1))(jest@30.5.2(@types/node@26.4.0)(supports-color@8.1.1))(supports-color@8.1.1)(typescript@6.0.3)
       '@tsconfig/node16':
-        specifier: ^16.1.8
-        version: 16.1.8
+        specifier: ^16.1.10
+        version: 16.1.10
       '@types/jest':
         specifier: ^30.0.0
         version: 30.0.0
@@ -1400,8 +1400,8 @@ packages:
     resolution: {integrity: sha512-RbzJvlNzmRq5c3O09UipeuXno4tA1FE6ikOjxZK0tuxVv3412l64l5t1W5pj4+rJq9vpkm/kwiR07aZXnsKPxw==}
     engines: {node: '>= 6'}
 
-  '@tsconfig/node16@16.1.8':
-    resolution: {integrity: sha512-T/CfdwFry660WjZor56z0F3pxeCllt8KOxWcHFW6ZEuULKUObTDEMdgtctyuJPxwqyWDsvHRfxHaJ4FIICyoqQ==}
+  '@tsconfig/node16@16.1.10':
+    resolution: {integrity: sha512-gC97BKqPKPeIueEiXs1xdmlPlnX5NBwf95z2VXzR7+ff4O3nakPt0yBaCiuFDNUuVnJVrDs0GEbX+lUP4iyfWQ==}
 
   '@types/babel__core@7.20.5':
     resolution: {integrity: sha512-qoQprZvz5wQFJwMDqeseRXWv3rqMvhgpbXFfVyWhbx9X47POIA6i/+dXefEmZKoAgOaTdaIgNSMqMIU61yRyzA==}
@@ -5786,7 +5786,7 @@ snapshots:
 
   '@tootallnate/once@1.1.2': {}
 
-  '@tsconfig/node16@16.1.8': {}
+  '@tsconfig/node16@16.1.10': {}
 
   '@types/babel__core@7.20.5':
     dependencies:
