@@ -31,7 +31,7 @@
   },
   "dependencies": {
     "@babel/core": "^7.29.16",
-    "@babel/node": "^7.29.7",
+    "@babel/node": "^7.29.17",
     "@babel/preset-env": "^7.29.7",
     "@babel/preset-typescript": "^7.29.7",
     "@exercism/babel-preset-javascript": "^0.7.0",

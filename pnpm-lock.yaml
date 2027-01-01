@@ -12,8 +12,8 @@ importers:
         specifier: ^7.29.16
         version: 7.29.16(supports-color@8.1.1)
       '@babel/node':
-        specifier: ^7.29.7
-        version: 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))
+        specifier: ^7.29.17
+        version: 7.29.17(@babel/core@7.29.16(supports-color@8.1.1))
       '@babel/preset-env':
         specifier: ^7.29.7
         version: 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1)
@@ -427,8 +427,8 @@ packages:
     resolution: {integrity: sha512-JGNbyEyvOAvceLDQoO6b/w/HbW6KX3sdWgrPCFcAyHfhfsqRoRN14vfaG3GZ90g2dVK7UEe65giopuldeimBjg==}
     engines: {node: '>=6.9.0'}
 
-  '@babel/node@7.29.7':
-    resolution: {integrity: sha512-nfdPXz8/mD3/t+1nE1DKwGR14Ccjt5xeF7u3g7sqWnLi4yR6n+9Z0kThIROF8SRM07ZKpEtiWSKpWKxsMiJeew==}
+  '@babel/node@7.29.17':
+    resolution: {integrity: sha512-H/XE2NyuE+yJ8zmmrC1/Nulo44Sto0XKU9gYTR4pKfTJezLjjXbQVcJtV9v/OwIX/biVFIGC8sF9KxsLxIhDCg==}
     engines: {node: '>=6.9.0'}
     hasBin: true
     peerDependencies:
@@ -923,8 +923,8 @@ packages:
     peerDependencies:
       '@babel/core': ^7.0.0-0
 
-  '@babel/register@7.29.7':
-    resolution: {integrity: sha512-AMGJoWuES861riy6pcB0fphE1YXybtQnBYQMuIyPv6mKLiosfa79BKTnAOyx215c/3RJPJpdQwoHZ3earVH7AA==}
+  '@babel/register@7.29.17':
+    resolution: {integrity: sha512-JeabdGGaU7aov4KNwI042RLA21m+V6YH6Z3r5xcUvKiFqGVKPcizzpYhpM8eUbwshzD+PZyH9FY5NFXXn4D6Bg==}
     engines: {node: '>=6.9.0'}
     peerDependencies:
       '@babel/core': ^7.0.0-0
@@ -4395,10 +4395,10 @@ snapshots:
       '@babel/template': 7.29.7
       '@babel/types': 7.29.15
 
-  '@babel/node@7.29.7(@babel/core@7.29.16(supports-color@8.1.1))':
+  '@babel/node@7.29.17(@babel/core@7.29.16(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.16(supports-color@8.1.1)
-      '@babel/register': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))
+      '@babel/register': 7.29.17(@babel/core@7.29.16(supports-color@8.1.1))
       commander: 6.2.1
       core-js: 3.49.0
       node-environment-flags: 1.0.6
@@ -4999,7 +4999,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@babel/register@7.29.7(@babel/core@7.29.16(supports-color@8.1.1))':
+  '@babel/register@7.29.17(@babel/core@7.29.16(supports-color@8.1.1))':
     dependencies:
       '@babel/core': 7.29.16(supports-color@8.1.1)
       clone-deep: 4.0.1
@@ -5123,7 +5123,7 @@ snapshots:
   '@exercism/babel-preset-javascript@0.1.2(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.16(supports-color@8.1.1)
-      '@babel/node': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))
+      '@babel/node': 7.29.17(@babel/core@7.29.16(supports-color@8.1.1))
       '@babel/preset-env': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1)
       core-js: 3.49.0
     transitivePeerDependencies:
@@ -5132,7 +5132,7 @@ snapshots:
   '@exercism/babel-preset-javascript@0.7.0(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.16(supports-color@8.1.1)
-      '@babel/node': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))
+      '@babel/node': 7.29.17(@babel/core@7.29.16(supports-color@8.1.1))
       '@babel/preset-env': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1)
       core-js: 3.45.1
     transitivePeerDependencies:
@@ -5141,7 +5141,7 @@ snapshots:
   '@exercism/babel-preset-typescript@0.7.0(supports-color@8.1.1)':
     dependencies:
       '@babel/core': 7.29.16(supports-color@8.1.1)
-      '@babel/node': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))
+      '@babel/node': 7.29.17(@babel/core@7.29.16(supports-color@8.1.1))
       '@babel/preset-env': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1)
       '@babel/preset-typescript': 7.29.7(@babel/core@7.29.16(supports-color@8.1.1))(supports-color@8.1.1)
       core-js: 3.43.0
